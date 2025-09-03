@@ -25,7 +25,8 @@ import kotlinx.coroutines.launch
  */
 @Composable
 fun OnboardingView(
-    viewModel: OnboardingViewModel
+    viewModel: OnboardingViewModel,
+    onFinish: () -> Unit = {} // <-- NUEVO
 ) {
     val pages by viewModel.pages.collectAsState()
     val currentPage by viewModel.currentPage.collectAsState()
